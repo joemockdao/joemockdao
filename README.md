@@ -37,13 +37,13 @@ Mobile architect from Rome with 25+ years in software. I build **free, native Ma
   <tr>
     <td width="76" align="center"><img src="https://giovannitrenta.it/assets/projects/sleeprec-icon.webp" width="56" alt="SleepRec icon"></td>
     <td><b>SleepRec</b><br>Sleep quality tracking.</td>
-    <td align="center"><a href="https://apps.apple.com/it/app/sleeprec/id1528754113"><img src="https://img.shields.io/badge/App_Store-%E2%98%85_4.4_%C2%B7_82_ratings-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="SleepRec on the App Store: 4.4 stars, 82 ratings"></a><br><a href="https://play.google.com/store/apps/details?id=it.joe.sleeprec"><img src="https://img.shields.io/badge/Google_Play-10K%2B_downloads-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="SleepRec on Google Play: 10K+ downloads"></a></td>
+    <td align="center"><a href="https://apps.apple.com/it/app/sleeprec/id1528754113"><img src="https://img.shields.io/badge/App_Store-%E2%98%85_4.3_%C2%B7_463_ratings-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="SleepRec on the App Store: 4.3 stars, 463 ratings worldwide"></a><br><a href="https://play.google.com/store/apps/details?id=it.joe.sleeprec"><img src="https://img.shields.io/badge/Google_Play-10K%2B_downloads-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="SleepRec on Google Play: 10K+ downloads"></a></td>
   </tr>
   <tr>
     <td width="76" align="center"><img src="https://giovannitrenta.it/assets/projects/joenote-icon.webp" width="56" alt="JoeNote icon"></td>
     <td><b>JoeNote</b><br>Quick notes and reminders.</td>
-    <td align="center"><a href="https://apps.apple.com/it/app/joenote/id6738133424"><img src="https://img.shields.io/badge/App_Store-%E2%98%85_5.0_%C2%B7_8_ratings-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="JoeNote on the App Store: 5.0 stars, 8 ratings"></a><br><a href="https://play.google.com/store/apps/details?id=it.note.joeNote"><img src="https://img.shields.io/badge/Google_Play-500%2B_downloads-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="JoeNote on Google Play: 500+ downloads"></a></td>
+    <td align="center"><a href="https://apps.apple.com/it/app/joenote/id6738133424"><img src="https://img.shields.io/badge/App_Store-%E2%98%85_5.0_%C2%B7_9_ratings-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="JoeNote on the App Store: 5.0 stars, 9 ratings worldwide"></a><br><a href="https://play.google.com/store/apps/details?id=it.note.joeNote"><img src="https://img.shields.io/badge/Google_Play-500%2B_downloads-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="JoeNote on Google Play: 500+ downloads"></a></td>
   </tr>
 </table>
 
-<sub>App Store ratings from the Italian storefront, December 2026.</sub>
+<sub>App Store ratings: worldwide average across all storefronts, December 2026.</sub>
